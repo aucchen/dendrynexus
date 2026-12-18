@@ -15,33 +15,32 @@
   "license": "MIT",
   "main": "lib/dendry.js",
   "dependencies": {
-    "argparse": "1.0.x",
-    "async": "1.x.x",
-    "browserify": "10.x.x",
-    "colors": "1.1.x",
-    "dive": "0.4.x",
-    "handlebars": "3.0.x",
-    "lodash": "3.10.x",
-    "mkdirp": "0.5.x",
-    "prompt": "0.2.x",
-    "terser": "^5.31.0",
+    "argparse": "3.0.x",
+    "async": "^1.5.2",
+    "browserify": "17.x.x",
+    "colors": "1.4.x",
+    "dive": "0.5.x",
+    "handlebars": "^4.7.10",
+    "lodash": "4.18.x",
+    "mkdirp": "3.0.x",
+    "prompt": "1.3.x",
+    "terser": "^5.51.4",
     "wordwrap": "1.0.x"
   },
   "devDependencies": {
-    "coveralls": "2.11.x",
-    "istanbul": "0.3.x",
-    "jscs": "1.13.x",
-    "jshint": "2.7.x",
-    "marked": "0.3.x",
-    "mocha": "2.2.x",
-    "mocha-jshint": "2.2.x",
-    "should": "6.0.x"
+    "coveralls": "3.1.x",
+    "jshint": "2.13.x",
+    "marked": "18.4.x",
+    "mocha": "12.0.x",
+    "mocha-jshint": "2.3.x",
+    "nyc": "^18.0.0",
+    "should": "13.2.x"
   },
   "engines": {
     "node": ">= 0.10"
   },
   "scripts": {
-    "test": "./node_modules/.bin/istanbul cover ./node_modules/.bin/_mocha",
+    "test": "nyc mocha",
     "test-on-travis": "./node_modules/.bin/istanbul cover --report lcovonly ./node_modules/.bin/_mocha",
     "upload-to-coveralls": "cat ./coverage/lcov.info | ./node_modules/coveralls/bin/coveralls.js"
   },
